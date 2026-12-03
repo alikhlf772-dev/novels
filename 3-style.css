@@ -1,0 +1,24 @@
+html,body{margin:0;background:#05070f}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;-webkit-text-size-adjust:100%}
+.an-app { background: #05070f; color: #e8eefc; padding: 20px 18px 28px; min-height: 100vh; max-width: 720px; margin: 0 auto; padding-top: max(20px, env(safe-area-inset-top)); padding-bottom: max(28px, env(safe-area-inset-bottom)); direction: rtl; text-align: start; font-family: inherit; }
+.an-cover { width: 100%; border-radius: 16px; display: block; margin-bottom: 18px; }
+.an-h1 { font-size: 26px; line-height: 1.5; margin: 6px 0 4px; color: #fff; font-weight: 600; }
+.an-sub { color: #8fa8d8; margin: 0 0 18px; font-size: 15px; }
+.an-btn, .an-card, .an-row, .an-back, .an-size button { font: inherit; color: #e8eefc; background: #0d1530; border: 1px solid #1d3a7a; border-radius: 12px; cursor: pointer; min-height: 44px; }
+.an-btn { padding: 10px 18px; }
+.an-primary { background: #1f5fff; border-color: #1f5fff; color: #fff; }
+.an-card { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 14px 16px; margin: 10px 0; text-align: start; }
+.an-card-t { font-size: 18px; font-weight: 600; color: #fff; }
+.an-card-s { font-size: 14px; color: #8fa8d8; }
+.an-row { display: flex; gap: 12px; align-items: center; width: 100%; padding: 10px 14px; margin: 8px 0; text-align: start; }
+.an-num { min-width: 44px; text-align: center; color: #5b9bff; font-weight: 600; }
+.an-back { padding: 8px 14px; margin-bottom: 12px; }
+.an-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.an-size { display: flex; gap: 8px; }
+.an-size button { min-width: 44px; }
+.an-body { padding: 4px 0 12px; }
+.an-p { margin: 0 0 6px; overflow-wrap: anywhere; }
+.an-author { margin: 18px 0 0; color: #5b9bff; text-align: center; }
+.an-hr { border: 0; border-top: 1px solid #1d3a7a; margin: 16px 0; }
+.an-code { font-family: inherit; background: #0d1d4a; color: #9cc2ff; padding: 1px 6px; border-radius: 6px; }
+.an-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.an-foot { margin-top: 32px; padding-top: 14px; border-top: 1px solid #1d3a7a; text-align: center; color: #8fa8d8; font-size: 14px; line-height: 1.9; }
